@@ -11,6 +11,9 @@ O hacker aleatório, que só quer descobrir algo mais com experimentos. ( eu sou
 E o Hacker que verdadeiramente sabe exatamente o que ta fazendo.
 E o cracker.
 Veremos as linguagens de programação, e as primeiras delas.
-O CMD prompet de comando.
-E as plataformas de banco de dados
-Programação pra internet. Java script/Ruby ou SQL/PQP/html...
+
+
+Veremos também
+O CMD/ prompet de comando.
+E as plataformas de banco de dados.
+Programação pra internet; Java script/Ruby ou SQL/PQP/html...
