@@ -1,4 +1,7 @@
 Welcome to the inform-tica wiki!
+
+
+
 Nós vamos ver os hadwares e suas matérias primas;
 A história e composição de matérias primas de um televisor.
 Atalhos e janelas secretas de uma programação.
